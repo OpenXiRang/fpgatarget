@@ -1,0 +1,22 @@
+name: fpgatarget
+version: 0.1.0
+spec: '2.0'
+kind: target
+lang:
+- bsv
+provides:
+- tech.sram
+- tech.pad
+- tech.clk
+- tech.pwr
+- tech.phy
+- tech.flow
+deps:
+  xrabi: ^0.1
+identity:
+  slug: fpgatarget-openxirang-target
+  display_name: FPGA BRAM/IOBUF/MMCM Target Provider
+  summary: Target-neutral FPGA TechABI provider and LUT/FF/BRAM/DSP PriceABI resource
+    model.
+  category: infrastructure
+  maturity: simulated

@@ -1,0 +1,19 @@
+target: fpgatarget
+metrics:
+  lut:
+    base:
+      fixed: 64.0
+    margin: 0.05
+  ff:
+    base:
+      fixed: 32.0
+    margin: 0.05
+  bram:
+    base:
+      fixed: 1.0
+  dsp:
+    base:
+      fixed: 0.0
+corner:
+  pdk: fpgatarget
+  freq_mhz: 100

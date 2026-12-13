@@ -143,3 +143,353 @@ entries:
       fixed: 33.0
     ff: 0
     source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  acpi:
+    base:
+      fixed: 266.0
+    ff: 157
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  adc:
+    base:
+      fixed: 332.0
+    ff: 61
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  alerthdl:
+    base:
+      fixed: 89.0
+    ff: 77
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  apic:
+    base:
+      fixed: 2801.0
+    ff: 1188
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  audio:
+    base:
+      fixed: 674.0
+    ff: 245
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  cache:
+    base:
+      fixed: 696.0
+    ff: 225
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  cordic:
+    base:
+      fixed: 974.0
+    ff: 291
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  cvfpu:
+    base:
+      fixed: 1687.0
+    ff: 198
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  cxl:
+    base:
+      fixed: 2240.0
+    ff: 837
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  dac:
+    base:
+      fixed: 250.0
+    ff: 196
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  ddrc:
+    base:
+      fixed: 634.0
+    ff: 239
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  dvp:
+    base:
+      fixed: 792.0
+    ff: 479
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  efuse:
+    base:
+      fixed: 782.0
+    ff: 623
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  ela:
+    base:
+      fixed: 2953.0
+    ff: 1232
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  erouter:
+    base:
+      fixed: 13021.0
+    ff: 3681
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  espi:
+    base:
+      fixed: 1386.0
+    ff: 740
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  eswitch:
+    base:
+      fixed: 16263.0
+    ff: 2354
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  etherbone:
+    base:
+      fixed: 3294.0
+    ff: 1261
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  evunit:
+    base:
+      fixed: 224.0
+    ff: 136
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  fec:
+    base:
+      fixed: 1877.0
+    ff: 244
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  fft:
+    base:
+      fixed: 1907.0
+    ff: 2200
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  fir:
+    base:
+      fixed: 954.0
+    ff: 650
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  gic:
+    base:
+      fixed: 1672.0
+    ff: 266
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  gzip:
+    base:
+      fixed: 2799.0
+    ff: 1049
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  hda:
+    base:
+      fixed: 242.0
+    ff: 146
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  hdmi:
+    base:
+      fixed: 471.0
+    ff: 159
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  hwpe:
+    base:
+      fixed: 367.0
+    ff: 234
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  hyperbus:
+    base:
+      fixed: 3555.0
+    ff: 1279
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  iommu:
+    base:
+      fixed: 1033.0
+    ff: 387
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  iopmp:
+    base:
+      fixed: 1597.0
+    ff: 605
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  ipmi:
+    base:
+      fixed: 373.0
+    ff: 150
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  iso7816:
+    base:
+      fixed: 258.0
+    ff: 101
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  jesd204:
+    base:
+      fixed: 306.0
+    ff: 139
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  jpeg:
+    base:
+      fixed: 2323.0
+    ff: 556
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  keymgr:
+    base:
+      fixed: 425.0
+    ff: 302
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  lcctrl:
+    base:
+      fixed: 247.0
+    ff: 103
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  lcdc:
+    base:
+      fixed: 288.0
+    ff: 212
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  lpic:
+    base:
+      fixed: 510.0
+    ff: 290
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  mil1553:
+    base:
+      fixed: 465.0
+    ff: 254
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  mipi:
+    base:
+      fixed: 301.0
+    ff: 189
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  nand:
+    base:
+      fixed: 133.0
+    ff: 50
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  npu:
+    base:
+      fixed: 11614.0
+    ff: 5166
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  nvme:
+    base:
+      fixed: 4581.0
+    ff: 2440
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  otbn:
+    base:
+      fixed: 1105.0
+    ff: 844
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  pattgen:
+    base:
+      fixed: 260.0
+    ff: 171
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  pcie:
+    base:
+      fixed: 4965.0
+    ff: 609
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  pflash:
+    base:
+      fixed: 4379.0
+    ff: 2195
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  puf:
+    base:
+      fixed: 2431.0
+    ff: 653
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  qmem:
+    base:
+      fixed: 399.0
+    ff: 190
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  rocc:
+    base:
+      fixed: 437.0
+    ff: 176
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  rom:
+    base:
+      fixed: 19.0
+    ff: 5
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  rvcore:
+    base:
+      fixed: 17924.0
+    ff: 1707
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  rvdbg:
+    base:
+      fixed: 568.0
+    ff: 207
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  rvtrace:
+    base:
+      fixed: 1962.0
+    ff: 1142
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  sata:
+    base:
+      fixed: 400.0
+    ff: 140
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  scsi:
+    base:
+      fixed: 2886.0
+    ff: 2226
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  sdhci:
+    base:
+      fixed: 5490.0
+    ff: 4735
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  sdram:
+    base:
+      fixed: 258.0
+    ff: 209
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  serdes:
+    base:
+      fixed: 406.0
+    ff: 92
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  simdev:
+    base:
+      fixed: 896.0
+    ff: 419
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  spacewire:
+    base:
+      fixed: 171.0
+    ff: 77
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  spis:
+    base:
+      fixed: 375.0
+    ff: 222
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  syscon:
+    base:
+      fixed: 517.0
+    ff: 225
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  tdc:
+    base:
+      fixed: 583.0
+    ff: 290
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  tpm:
+    base:
+      fixed: 716.0
+    ff: 280
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  tsi:
+    base:
+      fixed: 570.0
+    ff: 184
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  typec:
+    base:
+      fixed: 1674.0
+    ff: 535
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  ufs:
+    base:
+      fixed: 4569.0
+    ff: 2402
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  usb:
+    base:
+      fixed: 378.0
+    ff: 141
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  virtio:
+    base:
+      fixed: 1593.0
+    ff: 485
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)

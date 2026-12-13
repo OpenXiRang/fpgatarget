@@ -16,4 +16,130 @@ metrics:
       fixed: 0.0
 corner:
   pdk: fpgatarget
+  device: ecp5-85f
   freq_mhz: 100
+  toolchain: bsc 2026.01 · yosys synth_ecp5 20260827
+unit: lut
+metric: lut
+margin: 0.05
+entries:
+  sram:
+    base:
+      fixed: 33.0
+    ff: 0
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  aclint:
+    base:
+      fixed: 281.0
+    ff: 162
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  gpio:
+    base:
+      fixed: 587.0
+    ff: 160
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  uart:
+    base:
+      fixed: 234.0
+    ff: 117
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  timer:
+    base:
+      fixed: 468.0
+    ff: 160
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  pwm:
+    base:
+      fixed: 268.0
+    ff: 196
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  wdt:
+    base:
+      fixed: 258.0
+    ff: 136
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  spi:
+    base:
+      fixed: 383.0
+    ff: 157
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  i2c:
+    base:
+      fixed: 224.0
+    ff: 82
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  rtc:
+    base:
+      fixed: 708.0
+    ff: 190
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  pinmux:
+    base:
+      fixed: 954.0
+    ff: 353
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  crc:
+    base:
+      fixed: 1615.0
+    ff: 146
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  mbox:
+    base:
+      fixed: 260.0
+    ff: 58
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  rng:
+    base:
+      fixed: 144.0
+    ff: 84
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  dma:
+    base:
+      fixed: 601.0
+    ff: 278
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  aplic:
+    base:
+      fixed: 3068.0
+    ff: 1044
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  imsic:
+    base:
+      fixed: 1159.0
+    ff: 138
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  can:
+    base:
+      fixed: 2174.0
+    ff: 711
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  qei:
+    base:
+      fixed: 501.0
+    ff: 165
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  onew:
+    base:
+      fixed: 265.0
+    ff: 95
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  ps2:
+    base:
+      fixed: 243.0
+    ff: 123
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  rcu:
+    base:
+      fixed: 158.0
+    ff: 84
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  pmu:
+    base:
+      fixed: 321.0
+    ff: 113
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  ainfo:
+    base:
+      fixed: 33.0
+    ff: 0
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)

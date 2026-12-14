@@ -493,3 +493,8 @@ entries:
       fixed: 1593.0
     ff: 485
     source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  crypto:
+    base:
+      fixed: 34376.0
+    ff: 5494
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)

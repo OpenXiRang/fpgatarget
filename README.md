@@ -18,6 +18,11 @@
 
 `provides`: `tech.sram`, `tech.pad`, `tech.clk`, `tech.pwr`, `tech.phy`, `tech.flow`.
 
+### PriceABI Calibration
+
+- **Entries**: `95` BSV-emitted modules (`yosys synth_ecp5`, LUT4/FF).
+- **Scope**: `oss-cad-suite 20260827` target-neutral FPGA resource model.
+
 ### Usage
 
 ```console

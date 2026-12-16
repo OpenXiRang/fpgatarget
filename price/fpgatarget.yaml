@@ -509,3 +509,81 @@ entries:
       fixed: 12163.0
     ff: 2389
     source: yosys synth_ecp5 (oss-cad-suite 20260827, mkEthWrap_64 bufWords=64)
+  amba:
+    base:
+      fixed: 0.0
+    ff: 0
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkAxi4LiteWire#(32, 32) pure wire bundle
+  avalon:
+    base:
+      fixed: 0.0
+    ff: 0
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkAvmmWire#(32, 32) pure wire bundle
+  bridge:
+    base:
+      fixed: 592.0
+    ff: 315
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkAxi4LiteToObi#(32, 32)
+  busprobe:
+    base:
+      fixed: 386.0
+    ff: 275
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkAxiDelay#(12, 32, 32, 16)
+  cohdir:
+    base:
+      fixed: 2212.0
+    ff: 384
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkCohDir#(64, 4)
+  noc:
+    base:
+      fixed: 9154.0
+    ff: 2060
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkVcRouter(Torus#(2, 2), ArbMatrix, 2 VC, 64b)
+  obi:
+    base:
+      fixed: 0.0
+    ff: 0
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkObiWire#(32, 32) pure wire bundle
+  tilelink:
+    base:
+      fixed: 0.0
+    ff: 0
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkTlulWire#(32, 32, 4) pure wire bundle
+  ucie:
+    base:
+      fixed: 846.0
+    ff: 325
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkUcieLink#(64, 2) depth=4
+  wishbone:
+    base:
+      fixed: 0.0
+    ff: 0
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkWbWire#(32, 32) pure wire bundle
+  xbar:
+    base:
+      fixed: 138.0
+    ff: 64
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkFabric 2x32b RegIf crossbar
+  xrabi:
+    base:
+      fixed: 2.0
+    ff: 32
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: RegIf#(12, 32) minimal register target
+  xrchan:
+    base:
+      fixed: 44.0
+    ff: 76
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+    note: mkStreamSkid#(32, 4)

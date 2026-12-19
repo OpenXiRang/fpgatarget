@@ -587,3 +587,53 @@ entries:
     ff: 76
     source: yosys synth_ecp5 (oss-cad-suite 20260827)
     note: mkStreamSkid#(32, 4)
+  isp:
+    base:
+      fixed: 48.0
+    ff: 108
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  blitter:
+    base:
+      fixed: 99.0
+    ff: 256
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  dsi:
+    base:
+      fixed: 99.0
+    ff: 0
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  edp:
+    base:
+      fixed: 96.0
+    ff: 64
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  opi:
+    base:
+      fixed: 2766.0
+    ff: 516
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  lpddr4:
+    base:
+      fixed: 78.0
+    ff: 24
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  hrpwm:
+    base:
+      fixed: 39.0
+    ff: 72
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  sinc3:
+    base:
+      fixed: 6.0
+    ff: 700
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  canxl:
+    base:
+      fixed: 72.0
+    ff: 44
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+  dcls:
+    base:
+      fixed: 72.0
+    ff: 268
+    source: yosys synth_ecp5 (oss-cad-suite 20260827)

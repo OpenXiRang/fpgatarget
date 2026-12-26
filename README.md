@@ -20,7 +20,7 @@
 
 ### PriceABI Calibration
 
-- **Entries**: `95` BSV-emitted modules (`yosys synth_ecp5`, LUT4/FF).
+- **Entries**: `120` measured modules (`price/fpgatarget.yaml`, `yosys synth_ecp5`, LUT4/FF/DP16KD/MULT18X18D).
 - **Scope**: `oss-cad-suite 20260827` target-neutral FPGA resource model.
 
 ### Usage

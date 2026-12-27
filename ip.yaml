@@ -5,6 +5,7 @@ kind: target
 layer: X-Target
 lang:
 - bsv
+- verilog
 identity:
   slug: fpgatarget-openxirang-target
   display_name: FPGA BRAM/IOBUF/MMCM Target Provider

@@ -5,3 +5,25 @@ jobs:
     uses: OpenXiRang/.github/.github/workflows/pkg-ci.yml@main
     permissions:
       contents: write
+
+  fpga-synth:
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Yosys
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y --no-install-recommends yosys
+      - name: Synthesize ECP5 (DCUA + ODDRX2F + IDDRX2F)
+        run: |
+          yosys -p "read_verilog rtl/ecp5_serdes_shell.v; synth_ecp5 -top ecp5_serdes_shell; stat" | tee /tmp/ecp5.log
+          grep -q "DCUA" /tmp/ecp5.log
+          grep -q "ODDRX2F" /tmp/ecp5.log
+          grep -q "IDDRX2F" /tmp/ecp5.log
+      - name: Synthesize Artix-7 (GTPE2_CHANNEL + OSERDESE2 + ISERDESE2)
+        run: |
+          yosys -p "read_verilog rtl/artix7_serdes_shell.v; synth_xilinx -family xc7 -top artix7_serdes_shell; stat" | tee /tmp/xc7.log
+          grep -q "GTPE2_CHANNEL" /tmp/xc7.log
+          grep -q "OSERDESE2" /tmp/xc7.log
+          grep -q "ISERDESE2" /tmp/xc7.log

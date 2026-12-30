@@ -639,11 +639,11 @@ entries:
     source: yosys synth_ecp5 (oss-cad-suite 20260827)
   acmp:
     base:
-      fixed: 221.0
-    ff: 70
-    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+      fixed: 217.0
+    ff: 79
+    source: yosys synth_ecp5 (oss-cad-suite 20261215)
   ble:
     base:
-      fixed: 259.0
-    ff: 174
-    source: yosys synth_ecp5 (oss-cad-suite 20260827)
+      fixed: 943.0
+    ff: 375
+    source: yosys synth_ecp5 (oss-cad-suite 20261215)

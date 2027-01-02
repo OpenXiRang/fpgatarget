@@ -11,19 +11,47 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Install Yosys
+      - name: Install Yosys and PyYAML
         run: |
           sudo apt-get update
-          sudo apt-get install -y --no-install-recommends yosys
+          sudo apt-get install -y --no-install-recommends yosys python3-yaml
       - name: Synthesize ECP5 (DCUA + ODDRX2F + IDDRX2F)
         run: |
           yosys -p "read_verilog rtl/ecp5_serdes_shell.v; synth_ecp5 -top ecp5_serdes_shell; stat" | tee /tmp/ecp5.log
           grep -q "DCUA" /tmp/ecp5.log
           grep -q "ODDRX2F" /tmp/ecp5.log
           grep -q "IDDRX2F" /tmp/ecp5.log
-      - name: Synthesize Artix-7 (GTPE2_CHANNEL + OSERDESE2 + ISERDESE2)
+      - name: Synthesize Artix-7 SerDes (GTPE2_CHANNEL + OSERDESE2 + ISERDESE2)
         run: |
           yosys -p "read_verilog rtl/artix7_serdes_shell.v; synth_xilinx -family xc7 -top artix7_serdes_shell; stat" | tee /tmp/xc7.log
           grep -q "GTPE2_CHANNEL" /tmp/xc7.log
           grep -q "OSERDESE2" /tmp/xc7.log
           grep -q "ISERDESE2" /tmp/xc7.log
+      - name: Synthesize Artix-7 & Zynq-7000 board shells (IBUFDS + MMCME2_ADV + BUFG + BUFGMUX)
+        run: |
+          yosys -p "read_verilog rtl/artix7_board_clk_rst.v; synth_xilinx -family xc7 -top artix7_board_clk_rst; stat" | tee /tmp/a7_clk.log
+          grep -q "IBUFDS" /tmp/a7_clk.log
+          grep -q "MMCME2_ADV" /tmp/a7_clk.log
+          grep -q "BUFG" /tmp/a7_clk.log
+          yosys -p "read_verilog rtl/zynq7_ps_pl_shell.v; synth_xilinx -family xc7 -top zynq7_ps_pl_shell; stat" | tee /tmp/z7_clk.log
+          grep -q "BUFG" /tmp/z7_clk.log
+          grep -q "BUFGMUX" /tmp/z7_clk.log
+      - name: Validate 122/122 PriceABI tables and multi-board BGA schemas
+        run: |
+          python3 - <<'PY'
+          import pathlib, yaml
+          ecp5 = yaml.safe_load(pathlib.Path("price/fpgatarget.yaml").read_text())
+          xc7 = yaml.safe_load(pathlib.Path("price/xc7.yaml").read_text())
+          assert len(ecp5["entries"]) == 122, len(ecp5["entries"])
+          assert len(xc7["entries"]) == 122, len(xc7["entries"])
+          assert set(ecp5["entries"]) == set(xc7["entries"])
+          for bf in ("boards/ecp5_85f.yaml", "boards/alinx_pi_zn020.yaml", "boards/alinx_ax7203.yaml"):
+              doc = yaml.safe_load(pathlib.Path(bf).read_text())
+              assert doc["board"] and doc["part"] and doc["clocks"] and doc["pins"], bf
+              seen = set()
+              for net, spec in doc["pins"].items():
+                  pin = str(spec["pin"])
+                  assert pin not in seen, f"duplicate pin {pin} in {bf}"
+                  seen.add(pin)
+          print("FPGATARGET_SCHEMA_AND_122_XC7_PASS")
+          PY

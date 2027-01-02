@@ -1,0 +1,52 @@
+board: alinx-pi-zn020
+vendor: ALINX
+model: PI-ZN020-F1-1
+part: xc7z020clg400-1
+family: xc7
+toolchain: yosys synth_xilinx / Vivado Basic (free tier)
+price_table: price/xc7.yaml
+default_iostandard: LVCMOS33
+resources:
+  lut6: 53200
+  ff: 106400
+  bram36: 140
+  dsp48e1: 220
+  io: 125
+ps7:
+  cpu: Dual Cortex-A9 32-bit
+  ddr3_mb: 256
+  ddr3_width: 16
+  fclk0_mhz: 100.0
+  m_axi_gp0: true
+  onboard_jtag: FT2232HL
+bitstream:
+  cfgbvs: VCCO
+  config_voltage: 3.3
+  compress: true
+clocks:
+  - name: clk
+    port: clk
+    pin: U18
+    mhz: 50.0
+    iostandard: LVCMOS33
+pins:
+  clk: {pin: U18, iostandard: LVCMOS33, direction: input}
+  rst_n: {pin: U19, iostandard: LVCMOS33, direction: input, pullup: true}
+  uart_tx: {pin: R14, iostandard: LVCMOS33, direction: output}
+  uart_rx: {pin: P14, iostandard: LVCMOS33, direction: input}
+  led0: {pin: T14, iostandard: LVCMOS33, direction: output}
+  led1: {pin: T15, iostandard: LVCMOS33, direction: output}
+  led2: {pin: T16, iostandard: LVCMOS33, direction: output}
+  led3: {pin: U17, iostandard: LVCMOS33, direction: output}
+  key0: {pin: V15, iostandard: LVCMOS33, direction: input, pullup: true}
+  key1: {pin: W15, iostandard: LVCMOS33, direction: input, pullup: true}
+  gpio0: {pin: T11, iostandard: LVCMOS33, direction: inout}
+  gpio1: {pin: T10, iostandard: LVCMOS33, direction: inout}
+  gpio2: {pin: T12, iostandard: LVCMOS33, direction: inout}
+  gpio3: {pin: U12, iostandard: LVCMOS33, direction: inout}
+  gpio4: {pin: V12, iostandard: LVCMOS33, direction: inout}
+  gpio5: {pin: W13, iostandard: LVCMOS33, direction: inout}
+  gpio6: {pin: W14, iostandard: LVCMOS33, direction: inout}
+  gpio7: {pin: Y14, iostandard: LVCMOS33, direction: inout}
+  hdmi_clk_p: {pin: N18, iostandard: TMDS_33, direction: output}
+  hdmi_clk_n: {pin: P19, iostandard: TMDS_33, direction: output}

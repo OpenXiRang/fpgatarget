@@ -1,0 +1,29 @@
+board: ecp5-85f
+vendor: Lattice
+part: LFE5U-85F-6BG381C
+family: ecp5
+toolchain: yosys + nextpnr-ecp5 (open-source)
+price_table: price/fpgatarget.yaml
+default_iostandard: LVCMOS33
+resources:
+  lut4: 83640
+  ff: 83640
+  bram: 208
+  dsp: 156
+  io: 205
+  serdes: 4
+clocks:
+  - name: clk
+    port: clk
+    pin: G2
+    mhz: 25.0
+    iostandard: LVCMOS33
+pins:
+  clk: {pin: G2, iostandard: LVCMOS33, direction: input}
+  rst_n: {pin: R1, iostandard: LVCMOS33, direction: input, pullup: true}
+  uart_tx: {pin: L4, iostandard: LVCMOS33, direction: output}
+  uart_rx: {pin: M1, iostandard: LVCMOS33, direction: input}
+  led0: {pin: B2, iostandard: LVCMOS33, direction: output}
+  led1: {pin: C2, iostandard: LVCMOS33, direction: output}
+  led2: {pin: C1, iostandard: LVCMOS33, direction: output}
+  led3: {pin: D2, iostandard: LVCMOS33, direction: output}

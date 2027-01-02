@@ -1,0 +1,647 @@
+target: fpgatarget-xc7
+metrics:
+  lut:
+    base:
+      fixed: 48.0
+    margin: 0.05
+  ff:
+    base:
+      fixed: 32.0
+    margin: 0.05
+  bram:
+    base:
+      fixed: 0.5
+  dsp:
+    base:
+      fixed: 0.0
+corner:
+  pdk: fpgatarget-xc7
+  device: xc7a200tfbg484-2
+  alt_device: xc7z020clg400-1
+  freq_mhz: 100
+  toolchain: bsc 2026.07.1 · yosys 0.68+195 synth_xilinx -family xc7
+unit: lut6
+metric: lut
+margin: 0.05
+entries:
+  sram:
+    base:
+      fixed: 1157.0
+    ff: 0
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  aclint:
+    base:
+      fixed: 290.0
+    ff: 162
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  gpio:
+    base:
+      fixed: 180.0
+    ff: 160
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  uart:
+    base:
+      fixed: 233.0
+    ff: 157
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  timer:
+    base:
+      fixed: 246.0
+    ff: 160
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  pwm:
+    base:
+      fixed: 218.0
+    ff: 196
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  wdt:
+    base:
+      fixed: 173.0
+    ff: 136
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  spi:
+    base:
+      fixed: 324.0
+    ff: 207
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  i2c:
+    base:
+      fixed: 194.0
+    ff: 116
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  rtc:
+    base:
+      fixed: 341.0
+    ff: 190
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  pinmux:
+    base:
+      fixed: 518.0
+    ff: 353
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  crc:
+    base:
+      fixed: 730.0
+    ff: 146
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  mbox:
+    base:
+      fixed: 153.0
+    ff: 58
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  rng:
+    base:
+      fixed: 126.0
+    ff: 84
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  dma:
+    base:
+      fixed: 521.0
+    ff: 278
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  aplic:
+    base:
+      fixed: 2467.0
+    ff: 1044
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  imsic:
+    base:
+      fixed: 626.0
+    ff: 138
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  can:
+    base:
+      fixed: 1979.0
+    ff: 1516
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  qei:
+    base:
+      fixed: 366.0
+    ff: 165
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  onew:
+    base:
+      fixed: 187.0
+    ff: 95
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  ps2:
+    base:
+      fixed: 193.0
+    ff: 123
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  rcu:
+    base:
+      fixed: 125.0
+    ff: 84
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  pmu:
+    base:
+      fixed: 278.0
+    ff: 113
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  ainfo:
+    base:
+      fixed: 10.0
+    ff: 0
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  acpi:
+    base:
+      fixed: 237.0
+    ff: 157
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  adc:
+    base:
+      fixed: 185.0
+    ff: 77
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  alerthdl:
+    base:
+      fixed: 76.0
+    ff: 77
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  apic:
+    base:
+      fixed: 964.0
+    ff: 1188
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  audio:
+    base:
+      fixed: 354.0
+    ff: 245
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  cache:
+    base:
+      fixed: 365.0
+    ff: 225
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  cordic:
+    base:
+      fixed: 715.0
+    ff: 291
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  cvfpu:
+    base:
+      fixed: 845.0
+    ff: 198
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 2
+  cxl:
+    base:
+      fixed: 870.0
+    ff: 837
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  dac:
+    base:
+      fixed: 214.0
+    ff: 208
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  ddrc:
+    base:
+      fixed: 412.0
+    ff: 241
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  dvp:
+    base:
+      fixed: 608.0
+    ff: 479
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  efuse:
+    base:
+      fixed: 542.0
+    ff: 623
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  ela:
+    base:
+      fixed: 992.0
+    ff: 1232
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  erouter:
+    base:
+      fixed: 8111.0
+    ff: 3841
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  espi:
+    base:
+      fixed: 690.0
+    ff: 740
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  eswitch:
+    base:
+      fixed: 7656.0
+    ff: 2874
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  etherbone:
+    base:
+      fixed: 1009.0
+    ff: 1261
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  evunit:
+    base:
+      fixed: 185.0
+    ff: 136
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  fec:
+    base:
+      fixed: 1034.0
+    ff: 244
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  fft:
+    base:
+      fixed: 1721.0
+    ff: 2200
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 12
+  fir:
+    base:
+      fixed: 754.0
+    ff: 362
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 27
+  gic:
+    base:
+      fixed: 1472.0
+    ff: 266
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  gzip:
+    base:
+      fixed: 3289.0
+    ff: 1049
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  hda:
+    base:
+      fixed: 203.0
+    ff: 147
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  hdmi:
+    base:
+      fixed: 292.0
+    ff: 159
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  hwpe:
+    base:
+      fixed: 246.0
+    ff: 234
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 3
+  hyperbus:
+    base:
+      fixed: 899.0
+    ff: 1279
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  iommu:
+    base:
+      fixed: 476.0
+    ff: 387
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  iopmp:
+    base:
+      fixed: 962.0
+    ff: 605
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  ipmi:
+    base:
+      fixed: 156.0
+    ff: 150
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  iso7816:
+    base:
+      fixed: 118.0
+    ff: 101
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  jesd204:
+    base:
+      fixed: 175.0
+    ff: 139
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  jpeg:
+    base:
+      fixed: 3133.0
+    ff: 556
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 10
+  keymgr:
+    base:
+      fixed: 333.0
+    ff: 302
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  lcctrl:
+    base:
+      fixed: 127.0
+    ff: 103
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  lcdc:
+    base:
+      fixed: 344.0
+    ff: 212
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  lpic:
+    base:
+      fixed: 392.0
+    ff: 290
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  mil1553:
+    base:
+      fixed: 215.0
+    ff: 254
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  mipi:
+    base:
+      fixed: 203.0
+    ff: 189
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  nand:
+    base:
+      fixed: 79.0
+    ff: 50
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  npu:
+    base:
+      fixed: 7813.0
+    ff: 4654
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 16
+  nvme:
+    base:
+      fixed: 1314.0
+    ff: 2440
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  otbn:
+    base:
+      fixed: 1514.0
+    ff: 844
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  pattgen:
+    base:
+      fixed: 211.0
+    ff: 171
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  pcie:
+    base:
+      fixed: 2645.0
+    ff: 854
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  pflash:
+    base:
+      fixed: 2553.0
+    ff: 2195
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  puf:
+    base:
+      fixed: 983.0
+    ff: 653
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  qmem:
+    base:
+      fixed: 301.0
+    ff: 190
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  rocc:
+    base:
+      fixed: 242.0
+    ff: 176
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  rom:
+    base:
+      fixed: 15.0
+    ff: 5
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  rvcore:
+    base:
+      fixed: 9131.0
+    ff: 1707
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 4
+  rvdbg:
+    base:
+      fixed: 378.0
+    ff: 207
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  rvtrace:
+    base:
+      fixed: 962.0
+    ff: 1142
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  sata:
+    base:
+      fixed: 257.0
+    ff: 140
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  scsi:
+    base:
+      fixed: 1024.0
+    ff: 2226
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  sdhci:
+    base:
+      fixed: 50484.0
+    ff: 4828
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  sdram:
+    base:
+      fixed: 195.0
+    ff: 208
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  serdes:
+    base:
+      fixed: 316.0
+    ff: 93
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  simdev:
+    base:
+      fixed: 381.0
+    ff: 419
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  spacewire:
+    base:
+      fixed: 96.0
+    ff: 77
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  spis:
+    base:
+      fixed: 251.0
+    ff: 222
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  syscon:
+    base:
+      fixed: 208.0
+    ff: 225
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  tdc:
+    base:
+      fixed: 275.0
+    ff: 290
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  tpm:
+    base:
+      fixed: 424.0
+    ff: 280
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  tsi:
+    base:
+      fixed: 344.0
+    ff: 184
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  typec:
+    base:
+      fixed: 1115.0
+    ff: 535
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  ufs:
+    base:
+      fixed: 1279.0
+    ff: 2402
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  usb:
+    base:
+      fixed: 443.0
+    ff: 255
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  virtio:
+    base:
+      fixed: 461.0
+    ff: 485
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  crypto:
+    base:
+      fixed: 12673.0
+    ff: 5494
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  pqc:
+    base:
+      fixed: 945.0
+    ff: 1025
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 6
+  eth:
+    base:
+      fixed: 48377.0
+    ff: 16727
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  amba:
+    base:
+      fixed: 40.0
+    ff: 32
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  avalon:
+    base:
+      fixed: 40.0
+    ff: 66
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  bridge:
+    base:
+      fixed: 10.0
+    ff: 11
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  busprobe:
+    base:
+      fixed: 312.0
+    ff: 250
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  cohdir:
+    base:
+      fixed: 56.0
+    ff: 24
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  noc:
+    base:
+      fixed: 18.0
+    ff: 0
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  obi:
+    base:
+      fixed: 38.0
+    ff: 66
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  tilelink:
+    base:
+      fixed: 78.0
+    ff: 72
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  ucie:
+    base:
+      fixed: 227.0
+    ff: 87
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  wishbone:
+    base:
+      fixed: 41.0
+    ff: 66
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  xbar:
+    base:
+      fixed: 38.0
+    ff: 98
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  xrabi:
+    base:
+      fixed: 96.0
+    ff: 0
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  xrchan:
+    base:
+      fixed: 129.0
+    ff: 118
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  isp:
+    base:
+      fixed: 498.0
+    ff: 226
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 6
+  blitter:
+    base:
+      fixed: 655.0
+    ff: 453
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 10
+  dsi:
+    base:
+      fixed: 128.0
+    ff: 103
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  edp:
+    base:
+      fixed: 143.0
+    ff: 105
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  opi:
+    base:
+      fixed: 4297.0
+    ff: 628
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  lpddr4:
+    base:
+      fixed: 86.0
+    ff: 56
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  hrpwm:
+    base:
+      fixed: 100.0
+    ff: 26
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  sinc3:
+    base:
+      fixed: 225.0
+    ff: 219
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  canxl:
+    base:
+      fixed: 182.0
+    ff: 81
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  dcls:
+    base:
+      fixed: 182.0
+    ff: 259
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  acmp:
+    base:
+      fixed: 165.0
+    ff: 79
+    source: yosys 0.68+195 synth_xilinx -family xc7
+  ble:
+    base:
+      fixed: 687.0
+    ff: 363
+    source: yosys 0.68+195 synth_xilinx -family xc7
+    dsp: 2

@@ -1,0 +1,51 @@
+board: alinx-ax7203
+vendor: ALINX
+model: AX7203
+part: xc7a200tfbg484-2
+family: xc7
+toolchain: yosys synth_xilinx / Vivado Basic (free tier)
+price_table: price/xc7.yaml
+default_iostandard: LVCMOS33
+resources:
+  lut6: 134600
+  ff: 269200
+  bram36: 365
+  dsp48e1: 740
+  io: 285
+  gtp: 4
+  ddr3_mb: 1024
+  ddr3_width: 32
+  pcie: Gen2 x4
+bitstream:
+  cfgbvs: VCCO
+  config_voltage: 3.3
+  compress: true
+clocks:
+  - name: sys_clk
+    port: sys_clk_p
+    pin: R4
+    mhz: 200.0
+    iostandard: DIFF_SSTL15
+    diff_pair:
+      neg_port: sys_clk_n
+      neg_pin: T4
+pins:
+  sys_clk_p: {pin: R4, iostandard: DIFF_SSTL15, direction: input}
+  sys_clk_n: {pin: T4, iostandard: DIFF_SSTL15, direction: input}
+  rst_n: {pin: T6, iostandard: LVCMOS15, direction: input}
+  uart_tx: {pin: P15, iostandard: LVCMOS33, direction: output}
+  uart_rx: {pin: R16, iostandard: LVCMOS33, direction: input}
+  led0: {pin: N13, iostandard: LVCMOS33, direction: output}
+  led1: {pin: N14, iostandard: LVCMOS33, direction: output}
+  led2: {pin: N15, iostandard: LVCMOS33, direction: output}
+  led3: {pin: U18, iostandard: LVCMOS33, direction: output}
+  key0: {pin: W19, iostandard: LVCMOS33, direction: input, pullup: true}
+  key1: {pin: Y18, iostandard: LVCMOS33, direction: input, pullup: true}
+  gpio0: {pin: M13, iostandard: LVCMOS33, direction: inout}
+  gpio1: {pin: L13, iostandard: LVCMOS33, direction: inout}
+  gpio2: {pin: L14, iostandard: LVCMOS33, direction: inout}
+  gpio3: {pin: L15, iostandard: LVCMOS33, direction: inout}
+  gpio4: {pin: M15, iostandard: LVCMOS33, direction: inout}
+  gpio5: {pin: M16, iostandard: LVCMOS33, direction: inout}
+  gpio6: {pin: K13, iostandard: LVCMOS33, direction: inout}
+  gpio7: {pin: K14, iostandard: LVCMOS33, direction: inout}
